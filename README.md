@@ -5,6 +5,10 @@ Semestrálny projekt - Techniky umelej inteligencie, Zadanie 05.
 **Cieľ:** z prevádzkových parametrov stroja určiť, či je vzorka
 **bez poruchy (0)** alebo **s poruchou (1)**.
 
+## Dataset
+
+[AI4I 2020 Predictive Maintenance Dataset](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset), UCI, ID 601.
+
 # Návod na spustenie kódu
 
 Celý kód je v notebooku `predictive_maintenance.ipynb`.

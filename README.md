@@ -1,1 +1,63 @@
-# TUI_Project
+# Prediktívna údržba priemyselného zariadenia
+
+Semestrálny projekt - Techniky umelej inteligencie, Zadanie 05.
+
+**Cieľ:** z prevádzkových parametrov stroja určiť, či je vzorka
+**bez poruchy (0)** alebo **s poruchou (1)**.
+
+# Návod na spustenie kódu
+
+Celý kód je v notebooku `predictive_maintenance.ipynb`.
+
+## 1. Stiahnutie
+
+```bat
+git clone https://github.com/Markiyan369/TUI_Project.git
+cd TUI_Project
+```
+
+## 2. Inštalácia
+
+Potrebný je Python a pripojenie na internet. Príkazy sú pre Windows `cmd`,
+každý sa spúšťa zvlášť:
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Na systéme Linux alebo macOS sa prostredie aktivuje príkazom
+`source .venv/bin/activate`.
+
+## 3. Spustenie
+
+```bat
+jupyter notebook predictive_maintenance.ipynb
+```
+
+V notebooku treba zvoliť *Run All* alebo spúšťať bunky postupne zhora nadol
+(Shift + Enter). Poradie je dôležité, pretože bunky na seba nadväzujú.
+
+Vo VS Code treba otvoriť notebook a cez *Select Kernel* vybrať prostredie `.venv`.
+
+Celý beh trvá približne 6 minút na CPU.
+
+## 4. Bunky notebooku
+
+| Bunky | Čo robia |
+|---|---|
+| `[1]` | importy a nastavenie seedu |
+| `[2]`–`[3]` | načítanie dát a graf rozloženia tried |
+| `[4]`–`[5]` | rozdelenie dát, One-Hot kódovanie, štandardizácia, `DataLoader` |
+| `[6]`–`[8]` | definícia siete, `pos_weight`, trénovacia funkcia |
+| `[9]`–`[10]` | trénovanie MLP-A a MLP-B, krivky učenia |
+| `[11]` | logistická regresia |
+| `[12]` | výber rozhodovacieho prahu na validácii |
+| `[13]`–`[16]` | metriky na teste, matice zámen, PR krivky, porovnanie modelov |
+| `[17]` | chybne klasifikované vzorky |
+
+## 5. Výstupy
+
+- `results/*.csv` – tabuľky s metrikami a chybne klasifikovanými vzorkami
+- `results/figures/*.png` – grafy
